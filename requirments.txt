@@ -1,0 +1,8 @@
+numpy
+pandas
+sickit-learn
+pickle
+opencv-python
+librosa
+sounddevice
+soundfile
